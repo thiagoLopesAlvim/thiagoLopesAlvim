@@ -6,7 +6,7 @@ A passionate **Full Stack Developer Junior** from **Brazil/ES**
 
 ### 🚀 About Me
 
-- 💼 I'm currently working at **Vitória Hospitalar**  
+- 💼 I'm currently working at **MIP Engenharia**  
 - 🌱 I’m currently learning **Flutter** for mobile development  
 - 💬 Ask me about **Laravel, Vue.js, Node.js, SQL, Flutter, and Python**  
 - 📫 How to reach me: **thiagoaugusto.alvim@gmail.com**
